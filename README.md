@@ -27,14 +27,31 @@ The game asks GitHub for a newer version each time it opens. If there is one, it
 | Esc | Pause |
 | F11 | Full screen |
 
+## Controller
+
+Xbox and PlayStation controllers (also the DualSense) work by cable and by Bluetooth. Pick one up and press a button: the game switches to it by itself, and back when you touch the keyboard or move the mouse.
+
+| Xbox | PlayStation | In a fight | In menus |
+|---|---|---|---|
+| Left stick | Left stick | Walk | Choose |
+| Right stick | Right stick | Turn the view | |
+| LT, RT | L2, R2 | Zoom | Gear type, bestiary zone |
+| X, Y, B, A, RB | Square, Triangle, Circle, Cross, R1 | Prayers | A / Cross: press. B / Circle: back |
+| X, Y, B | Square, Triangle, Circle | Card 1, 2, 3 | |
+| LB, RB, LT | L1, R1, L2 | Reroll, banish, skip a card | LB, RB: page left, right |
+| Menu | Options | Pause | Set out |
+
 Attacks happen on their own.
 
 ## Good to know
 
 - **Bones** refill prayer points. **Pies** heal. The **red magnet** pulls in all experience, coins and bones on the map.
-- **Purple dots** on the small map are guardians: beat one and choose a relic. **Large yellow dots** are chests you pay for with coins.
+- On the small map, the **stone head** is a guardian: beat it and choose a relic. The **chest sign** is a chest, which you open with coins. When the nearest one is too far away for the map, its sign waits on the rim and points the way.
+- **Pause** with Esc and move the mouse over your gear, relics, abilities, prayers or bonuses to see what each one does and where each bonus comes from.
+- Some abilities belong to one hero. The hero page shows which.
 - Red marks on the ground show where a boss is about to hit.
 - Skills, coins and gear stay with you, even when you lose. Put gear on and improve it under **Gear**.
 - Gear comes in sets of seven. Wear **three** pieces of one set for a bonus, and **five** for its special ability. The gear page shows both.
-- Winning opens the next zone, and Peril levels for more challenge.
+- There are eight zones. Winning opens the next one, and Peril levels for more challenge.
+- Prefer the simple models from before version 1.2? Switch **Models** to Old under **Options**.
 - Progress is in the `save` folder beside the game. Copy that folder to keep a backup. Delete it to start from zero.
