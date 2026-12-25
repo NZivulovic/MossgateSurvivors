@@ -4,7 +4,7 @@ An old-school survival game. Walk, survive the waves, choose a card at each leve
 
 ## Start
 
-1. Download **MossgateSurvivors.exe** from the [newest release](https://github.com/NZivulovic/MossgateSurvivors/releases/latest).
+1. [Download MossgateSurvivors.exe](https://github.com/NZivulovic/MossgateSurvivors/releases/latest/download/MossgateSurvivors.exe). It is also in the list of files on the front page of this repository.
 2. Put it in a folder of its own, for example on the desktop. The game keeps your progress beside it.
 3. Double-click it. Nothing needs to be installed.
 
