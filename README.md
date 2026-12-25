@@ -35,5 +35,6 @@ Attacks happen on their own.
 - **Purple dots** on the small map are guardians: beat one and choose a relic. **Large yellow dots** are chests you pay for with coins.
 - Red marks on the ground show where a boss is about to hit.
 - Skills, coins and gear stay with you, even when you lose. Put gear on and improve it under **Gear**.
+- Gear comes in sets of seven. Wear **three** pieces of one set for a bonus, and **five** for its special ability. The gear page shows both.
 - Winning opens the next zone, and Peril levels for more challenge.
 - Progress is in the `save` folder beside the game. Copy that folder to keep a backup. Delete it to start from zero.
